@@ -27,4 +27,3 @@ Evaluated over 50 consecutive frames (`640x480` resolution, confidence threshold
 1. **Clone the repository**
    ```bash
    git clone [https://github.com/ashishg2525-alt/object-detective.git](https://github.com/ashishg2525-alt/object-detective.git)
-   cd object-detective
