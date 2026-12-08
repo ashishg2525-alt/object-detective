@@ -20,7 +20,7 @@ Evaluated over 50 consecutive frames (`640x480` resolution, confidence threshold
 
 | Model Weights | Runtime | Avg Latency | Throughput |
 | :--- | :--- | :--- | :--- |
-| `yolov8n.pt` | PyTorch (Local) | **[XX.XX] ms/frame** | **[XX.X] FPS** |
+| `yolov8n.pt` | PyTorch (Local) | **[32.8] ms/frame** | **[30.5] FPS** |
 
 ## Quick Start
 
